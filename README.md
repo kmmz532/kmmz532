@@ -33,6 +33,7 @@ Links:
 Services:
 - https://blogit.kmmz.jp/
 - https://totp.kmmz.jp
+- https://kmmz.jp/sql-dungeons/
 - https://kmmz.jp/my-network-guy/
 
 ### PGP PUBLIC KEY FB80A5D1376B831DD6521CA518DE57468C443ADA
