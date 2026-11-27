@@ -25,9 +25,15 @@ My skills:
 
 Links:
 - https://kmmz.jp/
+- https://blog.kmmz.jp/
 - https://sv.kmmz.jp/wiki/
 - https://x.com/kmmz1127
 - https://teams.live.com/l/community/FBAJhLdWSqnnwujxgI
+
+Services:
+- https://blogit.kmmz.jp/
+- https://totp.kmmz.jp
+- https://kmmz.jp/my-network-guy/
 
 ### PGP PUBLIC KEY FB80A5D1376B831DD6521CA518DE57468C443ADA
 
